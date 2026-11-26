@@ -589,3 +589,109 @@
 //     }
 // }
 // console.log(student.greet());
+
+
+// ---> Use this keyword inside method.
+// let student = {
+//     name: "Kunal",
+//     age: 20,
+//     rank: 1,
+//     greet: function(){
+//         console.log(this.name);
+//     }
+// }
+// student.greet();
+
+
+// ---> Create nested object
+// let student = {
+//     name: "Kunal",
+//     age: 20,
+//     rank: 1,
+//     place : {
+//         country: "India",
+//         place: "Delhi"
+//     }
+// }
+// console.log(student.place.country);
+
+
+// ---> Access deeply nested property. 
+// let student = {
+//     name: "Kunal",
+//     age: 20,
+//     rank: 1,
+//     place : {
+//         country: "India",
+//         place: "Delhi",
+//         family: {
+//             fatherName: "Mahesh",
+//             fatherPlace: {
+//                 city: "Mumbai"
+//             }
+//         }
+//     }
+// }
+// console.log(student.place.family.fatherPlace.city);
+
+
+// ---> Destructure object properties.
+// let student = {
+//     name: "Kunal",
+//     age: 20,
+//     rank: 1,
+// }
+// let {name, age, rank} = student;
+// console.log(name);
+// console.log(age);
+// console.log(rank);
+
+
+// ---> Rename variables while destructuring.
+// let student = {
+//     name: "Kunal",
+//     age: 20,
+//     rank: 1,
+// }
+// let { name: studentName, age: studentAge, rank: studentRank } = student;
+// console.log(studentName);
+// console.log(studentAge);
+// console.log(studentRank);
+
+
+// ---> Add default values during destructuring.
+// let student = {
+//     name: "Kunal",
+//     age: 20
+// }
+// let { name, age, rank = 1 } = student;
+// console.log(name);
+// console.log(age);  
+// console.log(rank); 
+
+
+// ---> Copy object using spread operator.
+//  let student1 = {
+//     name: "Kunal",
+//     age: 20
+// }
+// let student2 ={
+//     ...student1
+// }
+// console.log(student2);
+
+
+// ---> Merge two objects.
+// let student1 = {
+//     name1: "Kunal",
+//     age1: 20
+// }
+// let student2 = {
+//     name: "Manav",
+//     age: 25
+// }
+// let student3 = {
+//     ...student1,
+//     ...student2
+// }
+// console.log(student3);
