@@ -695,3 +695,116 @@
 //     ...student2
 // }
 // console.log(student3);
+
+
+                                            // Advanced Objects + Real Logic \\
+
+                                        
+// ---> Use Object.keys() on object.
+// let user = {
+//     name: "Yash",
+//     age: 22,
+//     city: "Bhopal"
+// };
+// let keys = Object.keys(user);
+// console.log(keys);
+
+
+// ---> Use Object.values()
+// let user = {
+//     name: "Kunal",
+//     age: 22,
+//     city: "Bhopal"
+// };
+// let keys = Object.values(user);
+// console.log(keys);
+
+
+// ---> Use Object.entries()
+// let user = {
+//     name: "Kunal",
+//     age: 22,
+//     city: "Bhopal"
+// };
+// let entries = Object.entries(user);
+// console.log(entries);
+
+
+// ---> Loop through object using for...in
+// let user = {
+//     name: "Kunal",
+//     age: 22,
+//     city: "Bhopal"
+// };
+// for (let key in user){
+//     console.log(key);
+// }
+
+
+// ---> Freeze an object and test modification.
+// let user = {
+//     name: "Kunal",
+//     age: 22,
+//     city: "Bhopal"
+// };
+// Object.freeze(user);
+// user.name = "Rahul";
+// user.age = 25;
+// console.log(user);
+
+
+// ---> Seal an object and test modification.
+// let user = {
+//     name: "Kunal",
+//     age: 22,
+//     city: "Bhopal"
+// };
+// Object.seal(user);
+// user.name = "Rahul";
+// user.age = 25;
+// console.log(user);
+
+
+// ---> Create array of objects for users.
+// let users = [
+//     {
+//         name: "Kunal",
+//         age: 22,
+//         city: "Bhopal"
+//     },
+//     {
+//         name: "Rahul",
+//         age: 23,
+//         city: "Lucknow"
+//     },
+//     {
+//         name: "Aman",
+//         age: 21,
+//         city: "Delhi"
+//     }
+// ];
+// console.log(users);
+
+
+// ---> Find user with highest age.
+// let users = [
+//     {
+//         name: "Kunal",
+//         age: 22,
+//         city: "Bhopal"
+//     },
+//     {
+//         name: "Rahul",
+//         age: 25,
+//         city: "Lucknow"
+//     },
+//     {
+//         name: "Aman",
+//         age: 21,
+//         city: "Delhi"
+//     }
+// ];
+// let highestAgeUser = users.reduce((acc, val) => {
+//     return val.age > acc.age ? val : acc;
+// })
+// console.log(highestAgeUser);
